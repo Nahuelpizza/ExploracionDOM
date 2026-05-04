@@ -1,0 +1,11 @@
+body {
+    font-family: Arial, sans-serif;
+}
+
+/* Texto al lado del botón */
+#textoOculto {
+    display: none;
+    margin-left: 10px;
+    color: blue;
+    font-size: 14px;
+}
